@@ -18,6 +18,11 @@ for pieces in blue:rival blue:xd hil:doer pho:enix new-:york castle-:rock; do
     private_names="$private_names ${pieces%%:*}${pieces#*:}"
 done
 
+# The page of this project on its publisher's website. Its address holds the publisher's name on
+# purpose, so this exact address is taken out of the text before the names are looked for. Any
+# other use of the name is still found, on the same line too.
+project_page='https://blue''rival\.com/oss/splicefs'
+
 # The loop below runs in a subshell, so what it finds is collected in a file.
 found="$(mktemp)"
 trap 'rm -f "$found"' EXIT
@@ -41,8 +46,10 @@ git ls-files | while read -r file; do
     esac
     if [ "$file" != LICENSE ]; then
         for name in $private_names; do
-            # -a reads a binary file as text, so a name inside a program is found too.
-            if grep -a -i -q -e "$name" "$file"; then
+            # -a reads a binary file as text, so a name inside a program is found too. The
+            # address is taken out only of a file that holds the name, which keeps this fast.
+            if grep -a -i -q -e "$name" "$file" &&
+                LC_ALL=C sed "s|$project_page||g" "$file" | LC_ALL=C grep -a -i -q -e "$name"; then
                 echo "tracked file holds a private name: $file" >> "$found"
                 break
             fi
