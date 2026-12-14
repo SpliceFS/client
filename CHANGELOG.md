@@ -6,6 +6,10 @@ the SpliceFS client, `splicefs`.
 
 About SpliceFS, with links to the change log of every part: https://bluerival.com/oss/splicefs
 
+## [0.5.54] - 2026-12-14
+
+- Internal: the change log links to the new page about SpliceFS, https://bluerival.com/oss/splicefs.
+
 ## [0.5.53] - 2026-11-20
 
 - Internal: the client's FreeBSD tests use the FreeBSD image's boot template.
