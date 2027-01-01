@@ -6,6 +6,10 @@ the SpliceFS client, `splicefs`.
 
 The change log of all parts of SpliceFS, side by side: https://splicefs.org/changelog/
 
+## [0.5.55] - 2027-01-01
+
+- Internal: a dependency is updated. Nothing changes for users.
+
 ## [0.5.54] - 2027-01-01
 
 - The security policy says that version 0 is strictly for non-production use, and that all our
