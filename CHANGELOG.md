@@ -6,6 +6,12 @@ the SpliceFS client, `splicefs`.
 
 The change log of all parts of SpliceFS, side by side: https://splicefs.org/changelog/
 
+## [0.5.54] - 2027-01-01
+
+- The security policy says that version 0 is strictly for non-production use, and that all our
+  software is used at your own risk and has no warranty.
+- The security policy no longer promises a time for an answer or a fix for version 0.
+
 ## [0.5.53] - 2026-11-20
 
 - Internal: the client's FreeBSD tests use the FreeBSD image's boot template.
