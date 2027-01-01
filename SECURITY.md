@@ -2,8 +2,8 @@
 
 ## Use at your own risk
 
-- Version 0 of any software from BlueRival or its subsidiaries is strictly for non-production use.
-  You use it at your own risk.
+- Version 0 of any SpliceFS software is strictly for non-production use. You use it at your own
+  risk.
 - You also use our production software, version 1 and newer, at your own risk. None of our software
   has a warranty.
 
